@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Data Collection Form</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 60%;
+            margin: auto;
+            text-align: left;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        h2 {
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+
+<h2><mark>Student Data Collection Form</mark></h2>
+
+<div class="container">
+
+    <!-- Personal Information -->
+    <fieldset>
+        <legend><mark>Personal Information</mark></legend>
+
+        Full Name: 
+        <input type="text" placeholder="Enter full name"><br><br>
+
+        Email: 
+        <input type="email" placeholder="Enter email"><br><br>
+
+        Password: 
+        <input type="password" placeholder="Enter password"><br><br>
+
+        Age:
+        <input type="number" placeholder="Enter age"><br><br>
+
+        Date of Birth:
+        <input type="date"><br><br>
+
+        Upload Photo:
+        <input type="file"><br><br>
+    </fieldset>
+
+    <!-- Academic Information -->
+    <fieldset>
+        <legend><mark>Academic Information</mark></legend>
+
+        Branch:<br>
+        <input type="radio" name="branch"> BCA
+        <input type="radio" name="branch"> B.Tech
+        <br><br>
+
+        Skills:<br>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <input type="checkbox"> Python
+        <br><br>
+
+        Select Year:
+        <select>
+            <option>Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+        </select>
+        <br><br>
+
+        Portfolio URL:
+        <input type="url" placeholder="Enter portfolio link"><br><br>
+
+        Study Time:
+        <input type="text" placeholder="Enter study time"><br><br>
+
+        Preferred Week:
+        <input type="week"><br><br>
+
+        Preferred Month:
+        <input type="month"><br><br>
+
+        Admission Date & Time:
+        <input type="datetime-local"><br><br>
+    </fieldset>
+
+    <!-- Feedback Section -->
+    <fieldset>
+        <legend><mark>Feedback Section</mark></legend>
+
+        Rate HTML Knowledge (0–10): 
+        <input type="range" min="0" max="10"><br><br>
+
+        Write Your Feedback:<br>
+        <textarea rows="4" cols="50" placeholder="Type feedback here..."></textarea><br><br>
+
+        <mark>Note:</mark> Range is between 0 to 10.
+    </fieldset>
+
+    <center>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </center>
+
+</div>
+
+</body>
+</html>
